@@ -1,1 +1,1 @@
-Projet web Ruby on Rails
+Projet web Ruby on Rails by Gary Marigliano, Lucien Moor, Stéphane Eicher
