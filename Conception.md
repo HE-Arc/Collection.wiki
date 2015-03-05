@@ -25,3 +25,8 @@ Le projet est développé avec le Framework Ruby on Rails. La partie design est 
 * Gérer son compte 
  * Voir son profil
  * Modifier ses informations
+
+Classe
+![Class](http://image.noelshack.com/fichiers/2015/10/1425562141-class.jpg)
+Shéma
+![Schema](http://image.noelshack.com/fichiers/2015/10/1425562141-shema.jpg)
