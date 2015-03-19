@@ -1,0 +1,41 @@
+# TODO
+
+- [ ] ajouter description dans la timeline
+- [ ] Change le titre de la collection sur la page d'accueil
+- [ ] ajouter un bouton + sur la page d'accueil
+- [ ] Vue login
+  - [ ] vue
+  - [ ] validation + msg d'erreurs
+  - [ ] testé et validé par tous les membres de l'équipe
+- [ ] Vue inscription
+  - [ ] vue
+  - [ ] validation + msg d'erreurs
+  - [ ] testé et validé par tous les membres de l'équipe
+
+- [ ] Vue 1 CD
+  - [ ] lien entre pistes et CD
+  - [ ] suppression en cascade
+  - [ ] ajout d'une piste sans changer de page (AJAX)
+  - [ ] validation + msg d'erreurs
+  - [ ] testé et validé par tous les membres de l'équipe
+
+- [ ] Vue edit CD
+  - [ ] vue
+  - [ ] date d'achat > date du jour --> pas possible
+  - [ ] validation + msg d'erreurs
+  - [ ] testé et validé par tous les membres de l'équipe
+
+
+- [ ] Supprimer les routes invalides
+  - [ ] tracks TOUTES
+  - [ ] CD index()
+  - [ ] item_collection, on garde seulement show()
+  - [ ] testé et validé par tous les membres de l'équipe
+- [ ] Notion de collection privée/publique
+- [ ] Covers/pochettes des CD
+  - [ ] upload des images
+  - [ ] liaison des images (BDD <-> Blobstore)
+- [ ] filtres
+  - [ ] privé/public
+  - [ ] logged (voir son compte, voir sa collection,...)
+  - [ ] guest (se connecter, se déconnecter,...)
