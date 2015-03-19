@@ -1,7 +1,7 @@
 # TODO
 /!\ Pour tous les formulaires, pensez à les mettre à jour avec les nouveaux champs introduits par les migrations
-- [ ] ajouter description dans la timeline
-- [ ] Change le titre de la collection sur la page d'accueil
+- [x] Changer le titre de la collection sur la page d'accueil  --> A voir si on peut faire mieux quand on déplacera la timeline dans CollectionItemController (utiliser le controller de ItemCollection plutot que cherche l'itemCollection du premier CD)
+- [x] ajouter description dans la timeline
 - [ ] ajouter un bouton + sur la page d'accueil
 - [ ] Vue login
   - [ ] vue
