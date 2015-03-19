@@ -1,5 +1,5 @@
 # TODO
-
+/!\ Pour tous les formulaires, pensez à les mettre à jour avec les nouveaux champs introduits par les migrations
 - [ ] ajouter description dans la timeline
 - [ ] Change le titre de la collection sur la page d'accueil
 - [ ] ajouter un bouton + sur la page d'accueil
